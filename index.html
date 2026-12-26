@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, My Love 💜</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+  rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Floating Music Bar -->
+    <header class="music-bar">
+      <div class="music-bar-inner">
+        <div class="music-info">
+          <span class="music-disc" id="musicDisc" aria-hidden="true">♪</span>
+          <div>
+            <p class="music-title" id="musicTitle">Our Song</p>
+            <p class="music-artist" id="musicArtist">Tap to play ♥</p>
+          </div>
+        </div>
+        <button type="button" class="btn-music" id="musicToggle">
+          <span id="musicBtnIcon">▶</span>
+          <span id="musicBtnText">Play</span>
+        </button>
+      </div>
+      <audio id="bgAudio" autoplay loop preload="auto"></audio>
+    </header>
+
+        <!-- 1. Hero Section -->
+        <section class="hero" id="hero">
+          <div class="hero-particles" id="bgParticles" aria-hidden="true"></div>
+          <div class="hero-content">
+            <p class="hero-eyebrow" id="heroEyebrow">Happy Birthday, Beautiful</p>
+            <h1 class="hero-title" id="heroTitle">To The Girl Who Has My Whole Heart</h1>
+            <p class="hero-subtitle" id="heroMsg"></p>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" id="celebrateBtn">🎉 Pop Birthday Confetti</button>
+              <a href="#memories" class="btn-secondary">See Your 14 Photos ↓</a>
+            </div>
+            <p class="hero-signoff" id="heroSignoff"></p>
+          </div>
+        </section>
+
+          <!-- 2. 14 Photos & Wishes Scrollable Timeline -->
+          <section class="section" id="memories">
+            <div class="container">
+              <div class="section-header">
+                <span class="section-tag">14 Memories With You</span>
+                <h2>Our Favorite Moments</h2>
+                <p>Scroll through my favorite photos of us and a little wish for each one.</p>
+              </div>
+    <div class="timeline" id="timelineContainer"></div>
+  </div>
+  </section>
+
+    <!-- 3. Tap-to-Open Love Letters -->
+    <section class="section section-alt" id="envelopes">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">From My Heart</span>
+          <h2>Birthday Love Notes</h2>
+          <p>Tap any envelope to break the wax seal and read what I wrote for you.</p>
+        </div>
+        <div class="envelopes-grid" id="envelopesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Envelope Modal -->
+    <div class="modal-backdrop" id="envelopeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal-letter">
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close letter">✕</button>
+        <span class="modal-seal" id="modalSeal">♥</span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-body" id="modalBody"></p>
+        <p class="modal-signoff" id="modalSignoff"></p>
+      </div>
+    </div>
+
+    <!-- 4. 8 Tap-to-Flip Birthday Wishes -->
+    <section class="section" id="wishes">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tap Each Card</span>
+          <h2>8 Birthday Wishes For You</h2>
+          <p>Tap any card to flip it over and reveal your wish.</p>
+        </div>
+        <div class="cards-grid" id="wishesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Birthday Gift Vouchers -->
+    <section class="section section-alt" id="vouchers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Spoil Yourself</span>
+          <h2>Your Birthday Gift Vouchers</h2>
+          <p>Tap “Claim” on any coupon whenever you’re ready to redeem it.</p>
+        </div>
+        <div class="vouchers-grid" id="vouchersGrid"></div>
+      </div>
+    </section>
+
+  <footer class="footer">
+    <p>Happy Birthday, my love—I'm so lucky you're mine.</p>
+    <p class="footer-names" id="footerNames"></p>
+  </footer>
+
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
